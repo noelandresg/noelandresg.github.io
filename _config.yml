@@ -1,17 +1,21 @@
 # Site settings
 title: noel garcía
 description: Hi, this is my site.
-# baseurl: "/particle" # the subpath of your site, e.g. /blog
-url: https://noelgarcia.me # the base hostname & protocol for your site e.g. http://willianjusten.com.br
+url: https://noelgarcia.me
 
 # User settings
 username: Noel García
-user_description: ! I've been fortunate to live, work and study in different sceneries and met many persons. <br> I worked in small improvised offices, manufacturing facilities, and software development companys.<br> This diverse set of experiences taught me two things<br> <br>1. How to quickly learn and adapt to new situations and<br> 2. That I love working in small, energized teams that thrive on making 'something out of nothing'..
-user_title: Software Engineer
+user_title: Engineering Manager
 email: hi@noelgarcia.me
 twitter_username: noel_garcia
 github_username: noelandresg
-gplus_username: noelandresg
+linkedin_username: noelgarciac
+
+user_description: >
+  Engineering Manager at Nu (Nubank) with 10+ years of experience leading high-performing software teams, scaling fintech platforms, and building resilient distributed systems.<br><br>
+  Previously Engineering Manager at Kueski.<br><br>
+  I coursed the Master's program in Computer Science where I worked with AI and Machine Learning algorithms to forecast wind speed time series.<br><br>
+  I've worked in small improvised offices, manufacturing facilities, and software development companies. This diverse set of experiences taught me how to quickly learn and adapt to new situations, and that I love working in small, energized teams that thrive on making 'something out of nothing'.
 
 # Google-analytics
 google-analytics:
